@@ -260,30 +260,6 @@ Current test coverage focuses on critical form logic:
 - Safari (latest)
 - Edge (latest)
 
-## Known Limitations
-
-- Form data is not persisted between page refreshes
-- Mock API does not persist data
-- Direct URL access to intermediate form steps is prevented by design
-
-## Future Enhancements
-
-- Form data persistence (localStorage/sessionStorage)
-- Multi-language support (i18n)
-- Form field animations
-- Step-by-step form data preview
-- Export form data functionality
-- Integration with real backend API
-- Progressive Web App (PWA) features
-
-## License
-
-MIT License
-
-## Author
-
-Developed as part of a frontend development assessment demonstrating advanced React patterns, accessibility standards, and modern web development best practices.
-
 ## Screenshots
 
 ### Home Page
