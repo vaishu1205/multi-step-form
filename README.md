@@ -29,6 +29,39 @@ A fully responsive and accessible multi-step form application built with React, 
 - **Containerization**: Docker + Docker Compose
 - **Mock API**: Express.js
 
+  ## Screenshots
+
+### Home Page
+
+![Home Page](Images/Screenshot%202026-01-19%20142804.png)
+
+### Form Step 1 - Personal Information
+
+![Step 1](Images/Screenshot%202026-01-19%20142942.png)
+
+![Error Information](Images/Screenshot%202026-01-19%20142833.png)
+
+### Form Step 2 - Employment Status
+
+![Step 2](Images/Screenshot%202026-01-19%20143410.png)
+
+![Employement Information](Images/Screenshot%202026-01-19%20143431.png)
+
+### Form Step 3 - Preferences
+
+![Step 3](Images/Screenshot%202026-01-19%20144401.png)
+
+### Confirmation Page
+
+![Confirmation](Images/Screenshot%202026-01-19%20145605.png)
+
+### Mobile View
+
+![Mobile View](https://youtube.com/shorts/2hqMdIAR4fU?feature=share)
+
+![Desktop Live Demo](https://youtu.be/_VLYuDjxDfg)
+
+
 ## Project Structure
 
 ```
@@ -259,40 +292,6 @@ Current test coverage focuses on critical form logic:
 - Firefox (latest)
 - Safari (latest)
 - Edge (latest)
-
-## Screenshots
-
-### Home Page
-
-![Home Page](Images/Screenshot%202026-01-19%20142804.png)
-
-### Form Step 1 - Personal Information
-
-![Step 1](Images/Screenshot%202026-01-19%20142942.png)
-
-![Error Information](Images/Screenshot%202026-01-19%20142833.png)
-
-### Form Step 2 - Employment Status
-
-![Step 2](Images/Screenshot%202026-01-19%20143410.png)
-
-![Employement Information](Images/Screenshot%202026-01-19%20143431.png)
-
-### Form Step 3 - Preferences
-
-![Step 3](Images/Screenshot%202026-01-19%20144401.png)
-
-### Confirmation Page
-
-![Confirmation](Images/Screenshot%202026-01-19%20145605.png)
-
-### Mobile View
-
-![Mobile View](Images/Videos/multi-step-form_mobileview.mp4)
-
-## Video Demo
-
-[Link to Video Demo]
 
 Demonstrates:
 
