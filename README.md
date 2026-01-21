@@ -55,11 +55,10 @@ A fully responsive and accessible multi-step form application built with React, 
 
 ![Confirmation](Images/Screenshot%202026-01-19%20145605.png)
 
-### Mobile View
+### Live Demo
+Mobile View : https://youtube.com/shorts/2hqMdIAR4fU?feature=share
 
-![Mobile View](https://youtube.com/shorts/2hqMdIAR4fU?feature=share)
-
-![Desktop Live Demo](https://youtu.be/_VLYuDjxDfg)
+Desktop View: https://youtu.be/_VLYuDjxDfg
 
 
 ## Project Structure
